@@ -1,0 +1,400 @@
+02:03:01 #139554 run 46361580550.1: worker failed before a decision, retained for retry
+02:03:01 #139499 run 46361281856.1: 250s  Tphases=pr=0 prquery=1 headref=32 refs=32 decide=34 lintprep=62 indexed=64 lint=64 orderstart=64 orderclear=65 premerge=65 merged=246 end=250exit 0 merged by git
+02:03:02 #139466 run 46361151712.1: 379s  Tphases=pr=0 prquery=0 headref=29 refs=29 decide=30 lintprep=51 indexed=51 lint=51 orderstart=51 orderclear=51 premerge=51 merged=378 end=379exit 0 merged by git
+02:03:02 #139575 row b139575-f9c7183a64e3.3: batch verdict of 2026-11-30T14:36:04Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:03:02 #139576 row b139576-0655e4e29242.3: batch verdict of 2026-11-30T16:48:17Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:03:03 #139474 run 46361181223.1: 286s  Tphases=pr=0 prquery=1 headref=11 refs=11 decide=11 lintprep=65 indexed=67 lint=68 orderstart=68 orderclear=68 premerge=68 merged=285 end=286exit 0 merged by git
+02:03:03 #139584 row b139584-cf9be4603d0b.3: batch verdict of 2026-11-30T16:48:44Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:03:03 #139488 run 46361244989.1: 252s  Tphases=pr=0 prquery=1 headref=29 refs=29 decide=30 lintprep=59 indexed=61 lint=61 orderstart=61 orderunknown=65 premerge=65 merged=251 end=252exit 0 merged by git
+02:03:04 #139483 run 46361445436.1: 288s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=41 lintprep=71 indexed=72 lint=73 orderstart=73 orderclear=73 premerge=73 merged=283 end=288exit 0 merged by git
+02:03:06 #139478 run 46361203178.1: 288s  Tphases=pr=0 prquery=1 refs=74 decide=74 lintprep=78 indexed=79 lint=79 orderstart=79 orderclear=79 premerge=79 merged=284 end=288exit 0 merged by git
+02:03:06 #139491 run 46361251072.1: 7s  Tphases=pr=0 prfallback=1 end=7exit 0 
+02:03:08 #139592 row b139592-65fb0ac975ce.3: batch verdict of 2026-11-30T16:47:37Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:03:12 #139479 run 46361204800.1: 295s  Tphases=pr=0 prquery=1 refs=98 decide=98 lintprep=105 indexed=105 lint=105 orderstart=105 orderclear=105 premerge=105 end=295exit 0 
+02:03:14 #139589 run 46374930065.1: 8s  Tphases=pr=0 prfallback=0 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=8
+02:03:14 #139589 run 46374930065.1: worker failed before a decision, retained for retry
+02:03:14 #139589 run 46388510486.1: 8s  Tphases=pr=0 prfallback=1 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=8
+02:03:14 #139589 run 46388510486.1: worker failed before a decision, retained for retry
+02:03:14 #139589 run 46361586086.1: 9s  Tphases=pr=0 prfallback=0 end=8exit 0 
+02:03:14 #139589 run 46372805227.1: 9s  Tphases=pr=0 prfallback=0 end=8exit 0 
+02:03:15 #139597 row b139597-05fd790bee88.3: batch verdict of 2026-12-02T06:33:54Z (run 46820639501) cannot be reloaded on this runner, left to the census for a new check
+02:03:18 #139592 run 46361588309.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 0 skip: stale
+02:03:29 #139566 run 46361508051.1: 28s  Tphases=pr=0 prfallback=0 end=28exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=0 end=28
+02:03:29 #139566 run 46361508051.1: worker failed before a decision, retained for retry
+02:03:33 #139595 run 46361605693.1: 17s  Tphases=pr=0 prfallback=1 end=17exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=17
+02:03:33 #139595 run 46361605693.1: worker failed before a decision, retained for retry
+02:03:34 #139601 row b139601-9e96520f699a.3: batch verdict of 2026-12-02T08:49:33Z (run 46841681735) cannot be reloaded on this runner, left to the census for a new check
+02:03:34 #139598 run 46361607531.1: 17s  Tphases=pr=0 prfallback=0 end=17exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=17
+02:03:34 #139598 run 46361607531.1: worker failed before a decision, retained for retry
+02:03:35 #139602 row b139602-3fcc1efba8c2.3: batch verdict of 2026-11-30T12:59:31Z (run 46416853711) cannot be reloaded on this runner, left to the census for a new check
+02:05:33 queue: 1 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:06:20 #139597 run 46361728686.1: 184s  Tphases=pr=0 prquery=0 refs=101 decide=101 lintprep=175 indexed=175 lint=175 orderstart=175 orderclear=175 premerge=175 end=184exit 0 already on main
+02:06:31 #139444 run 46361083730.1: 8s  Tphases=pr=0 prfallback=1 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=8
+02:06:31 #139444 run 46361083730.1: worker failed before a decision, retained for retry
+02:07:01 #139554 run 46361580550.1: 28s  Tphases=pr=0 prfallback=0 end=28exit 0 
+02:07:08 #139560 run 46361640459.1: 6s  Tphases=pr=0 end=6exit 0 
+02:07:14 #139566 run 46361508051.1: 5s  Tphases=pr=0 prfallback=0 end=5exit 0 
+02:07:16 #139589 run 46374930065.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:07:18 #139589 run 46388510486.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 
+02:07:20 #139595 run 46361605693.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:07:20 #139595 run 46361605693.1: worker failed before a decision, retained for retry
+02:07:29 #139598 run 46361607531.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=1
+02:07:29 #139598 run 46361607531.1: worker failed before a decision, retained for retry
+02:07:49 #139541 run 46361532403.1: 530s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=27 lintprep=50 indexed=52 lint=52 orderstart=52 orderunknown=136 premerge=136 merged=529 end=530exit 0 merged by git
+02:07:50 #139489 run 46363774242.1: 534s  Tphases=pr=0 prquery=1 refs=138 decide=139 lintprep=143 indexed=143 lint=143 orderstart=143 orderclear=143 premerge=143 merged=533 end=534exit 0 merged by git
+02:07:51 #139568 run 46361523185.1: 289s  Tphases=pr=0 prquery=1 refs=92 decide=92 lintprep=98 indexed=98 lint=98 orderstart=98 orderclear=98 premerge=98 merged=289 end=289exit 0 merged by git
+02:07:52 #139565 run 46361679408.1: 430s  Tphases=pr=0 prquery=0 headref=35 refs=35 decide=35 lintprep=39 indexed=39 lint=39 orderstart=39 orderclear=39 premerge=39 merged=429 end=430exit 0 merged by git
+02:07:52 #139543 run 46361409460.1: 532s  Tphases=pr=0 prquery=0 headref=29 refs=29 decide=29 lintprep=42 indexed=42 lint=42 orderstart=43 orderunknown=135 premerge=135 merged=531 end=532exit 0 merged by git
+02:07:53 #139542 run 46361403809.1: 533s group commit: 30 merges fetch=35.252698726s build=8.242102731s push=68.908895774s builder=index slot=18 requests=32 Tphases=pr=0 prquery=1 headref=28 refs=28 decide=29 lintprep=51 indexed=52 lint=52 orderstart=52 orderunknown=136 premerge=136 merged=529 end=533exit 0 merged by git
+02:07:53 #139494 run 46361270741.1: 536s  Tphases=pr=0 prquery=0 headref=15 refs=15 decide=15 lintprep=25 indexed=27 lint=28 orderstart=28 orderunknown=138 premerge=138 merged=534 end=535exit 0 merged by git
+02:07:53 #139562 run 46361672486.1: 484s  Tphases=pr=1 prquery=1 headref=17 refs=17 decide=17 lintprep=20 indexed=21 lint=21 orderstart=21 orderunknown=86 premerge=86 merged=482 end=483exit 0 merged by git
+02:07:53 #139557 run 46361643427.1: 495s  Tphases=pr=0 prquery=1 headref=18 refs=18 decide=18 lintprep=24 indexed=24 lint=24 orderstart=24 orderunknown=97 premerge=97 merged=493 end=495exit 0 merged by git
+02:07:53 #139536 run 46361515303.1: 536s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=27 lintprep=52 indexed=54 lint=55 orderstart=55 orderunknown=138 premerge=138 merged=534 end=536exit 0 merged by git
+02:07:53 #139532 run 46361379269.1: 535s  Tphases=pr=0 prquery=1 headref=31 refs=31 decide=32 lintprep=44 indexed=45 lint=45 orderstart=45 orderunknown=137 premerge=137 merged=533 end=535exit 0 merged by git
+02:07:53 #139558 run 46361665385.1: 496s  Tphases=pr=0 prquery=0 headref=17 refs=17 decide=18 lintprep=24 indexed=24 lint=24 orderstart=24 orderunknown=98 premerge=98 merged=494 end=496exit 0 merged by git
+02:07:54 #139581 run 46361561158.1: 290s  Tphases=pr=0 prquery=0 refs=41 decide=41 lintprep=78 indexed=78 lint=78 orderstart=78 orderunknown=132 premerge=132 merged=288 end=289exit 0 merged by git
+02:07:54 #139561 run 46361623596.1: 491s  Tphases=pr=0 prquery=0 headref=15 refs=15 decide=16 lintprep=20 indexed=21 lint=21 orderstart=21 orderunknown=93 premerge=93 merged=489 end=491exit 0 merged by git
+02:07:54 #139492 run 46361259919.1: 537s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=16 lintprep=40 indexed=40 lint=40 orderstart=40 orderunknown=139 premerge=139 merged=535 end=537exit 0 merged by git
+02:07:54 #139555 run 46361584920.1: 525s  Tphases=pr=0 prquery=1 refs=48 decide=48 lintprep=54 indexed=54 lint=54 orderstart=54 orderunknown=126 premerge=126 merged=522 end=525exit 0 merged by git
+02:07:54 #139608 row b139608-ced90a113f92.3: batch verdict of 2026-11-30T14:29:06Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:07:54 #139609 row b139609-7b08e67c4bf4.3: batch verdict of 2026-11-30T16:50:51Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:07:54 #139584 run 46361569580.1: 288s  Tphases=pr=0 prquery=0 refs=129 decide=129 lintprep=141 indexed=141 lint=142 orderstart=142 orderclear=142 premerge=142 merged=287 end=288exit 0 merged by git
+02:07:55 #139551 run 46361606983.1: 529s  Tphases=pr=0 prquery=0 headref=43 refs=43 decide=44 lintprep=50 indexed=51 lint=51 orderstart=51 orderunknown=129 premerge=129 merged=525 end=529exit 0 merged by git
+02:07:55 #139535 run 46361519011.1: 536s  Tphases=pr=0 prquery=1 headref=32 refs=32 decide=32 lintprep=36 indexed=36 lint=36 orderstart=36 orderunknown=136 premerge=136 merged=532 end=536exit 0 merged by git
+02:07:55 #139600 run 46361608856.1: 265s  Tphases=pr=0 prquery=1 refs=50 decide=50 lintprep=58 indexed=58 lint=58 orderstart=58 orderunknown=106 premerge=106 merged=262 end=265exit 0 merged by git
+02:07:56 #139544 run 46361618349.1: 536s  Tphases=pr=0 prquery=1 headref=24 refs=24 decide=25 lintprep=48 indexed=49 lint=50 orderstart=50 orderunknown=136 premerge=136 merged=532 end=536exit 0 merged by git
+02:07:56 #139548 run 46361424537.1: 534s  Tphases=pr=0 prquery=0 headref=7 refs=7 decide=7 lintprep=14 indexed=15 lint=16 orderstart=16 orderunknown=133 premerge=133 merged=529 end=533exit 0 merged by git
+02:07:56 #139612 row b139612-5165e3a95f92.3: batch verdict of 2026-11-30T10:38:24Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:07:56 #139613 row b139613-8065db0983b8.3: batch verdict of 2026-11-30T16:54:07Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:07:56 #139511 run 46361321638.1: 539s  Tphases=pr=0 prquery=1 headref=23 refs=23 decide=25 lintprep=49 indexed=52 lint=52 orderstart=52 orderunknown=138 premerge=138 merged=534 end=539exit 0 merged by git
+02:07:56 #139559 run 46361634800.1: 498s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=18 lintprep=23 indexed=24 lint=24 orderstart=24 orderunknown=97 premerge=97 merged=493 end=498exit 0 merged by git
+02:07:56 #139614 row b139614-986962398cf4.3: batch verdict of 2026-11-30T14:40:20Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:07:56 #139615 row b139615-d8951de179af.3: batch verdict of 2026-11-30T16:49:38Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:07:56 #139495 run 46361266858.1: 539s  Tphases=pr=0 prquery=0 headref=31 refs=31 decide=32 lintprep=52 indexed=54 lint=54 orderstart=54 orderunknown=138 premerge=138 merged=534 end=539exit 0 merged by git
+02:07:57 #139517 run 46361337834.1: 538s  Tphases=pr=0 prquery=1 headref=54 refs=54 decide=55 lintprep=60 indexed=61 lint=61 orderstart=61 orderunknown=137 premerge=137 merged=533 end=538exit 0 merged by git
+02:07:57 #139619 row b139619-650dda8d61f7.3: batch verdict of 2026-11-30T14:25:32Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:07:57 #139503 run 46361283913.1: 540s  Tphases=pr=0 prquery=1 headref=56 refs=56 decide=56 lintprep=62 indexed=62 lint=62 orderstart=62 orderunknown=138 premerge=138 merged=536 end=540exit 0 merged by git
+02:07:57 #139621 row b139621-7fb996e2e99a.3: batch verdict of 2026-11-30T14:37:16Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:07:57 #139509 run 46361434560.1: 540s  Tphases=pr=0 prquery=1 headref=56 refs=56 decide=57 lintprep=62 indexed=63 lint=63 orderstart=63 orderunknown=138 premerge=138 merged=534 end=540exit 0 merged by git
+02:07:58 #139556 run 46361613279.1: 526s  Tphases=pr=0 prquery=0 refs=40 decide=41 lintprep=61 indexed=61 lint=61 orderstart=61 orderunknown=124 premerge=124 merged=520 end=526exit 0 merged by git
+02:07:58 #139564 run 46361707473.1: 483s  Tphases=pr=0 prquery=1 refs=44 decide=44 lintprep=73 indexed=74 lint=74 orderstart=74 orderunknown=80 premerge=80 merged=476 end=483exit 0 merged by git
+02:08:02 #139527 run 46361474232.1: 544s  Tphases=pr=0 prquery=1 refs=53 decide=54 lintprep=61 indexed=61 lint=61 orderstart=61 orderunknown=137 premerge=137 end=544exit 0 
+02:08:14 #139577 run 46361722011.1: 311s  Tphases=pr=0 prquery=1 refs=70 decide=70 lintprep=84 indexed=84 lint=84 orderstart=84 orderunknown=133 premerge=134 end=310exit 0 
+02:08:26 #139606 run 46361623965.1: 32s  Tphases=pr=0 prfallback=1 end=32exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=1 end=32
+02:08:26 #139606 run 46361623965.1: worker failed before a decision, retained for retry
+02:08:34 #139621 run 46361656161.1: 29s  Tphases=pr=0 prfallback=0 end=29exit 0 
+02:08:35 #139634 row b139634-f24a27d7670c.3: batch verdict of 2026-12-01T22:15:43Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:08:35 #139637 row b139637-27e36ed6b277.3: batch verdict of 2026-11-30T14:28:43Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:08:35 #139642 row b139642-4ae31b0cfc8d.3: batch verdict of 2026-11-30T14:27:20Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:08:36 #139627 run 46361869014.1: 32s  Tphases=pr=0 prfallback=1 end=32exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=1 end=32
+02:08:36 #139627 run 46361869014.1: worker failed before a decision, retained for retry
+02:08:37 #139629 run 46361817476.1: 32s  Tphases=pr=0 prfallback=0 end=32exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=0 end=32
+02:08:37 #139629 run 46361817476.1: worker failed before a decision, retained for retry
+02:08:37 #139628 run 46361680809.1: 33s  Tphases=pr=0 prfallback=0 end=32exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=0 end=32
+02:08:37 #139628 run 46361680809.1: worker failed before a decision, retained for retry
+02:08:38 #139646 row b139646-4e3f1a0b413c.3: batch verdict of 2026-11-30T16:54:39Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:08:38 #139648 row b139648-243d852d5fa6.3: batch verdict of 2026-11-30T12:41:42Z (run 46416853711) cannot be reloaded on this runner, left to the census for a new check
+02:08:39 #139649 row b139649-ce89fc59aac3.3: batch verdict of 2026-11-30T10:33:22Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:08:45 #139638 run 46361887006.1: 9s  Tphases=pr=0 prfallback=0 end=9exit 0 
+02:08:51 #139637 run 46361714415.1: 13s  Tphases=pr=0 prfallback=0 end=13exit 0 
+02:09:02 #139639 run 46361735880.1: 26s  Tphases=pr=0 prfallback=1 end=26exit 0 
+02:09:03 #139649 run 46372694489.1: 17s  Tphases=pr=0 prfallback=1 end=17exit 0 
+02:09:03 #139649 run 46374920215.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 0 
+02:09:05 #139649 run 46412227756.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:09:08 #139649 run 46418916619.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:09:08 #139652 row b139652-cea950e4d236.3: batch verdict of 2026-12-01T22:15:18Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:09:09 #139649 run 46361763228.1: 28s  Tphases=pr=0 prfallback=0 end=28exit 0 
+02:09:38 #139652 run 46361765214.1: 28s  Tphases=pr=0 prfallback=1 end=28exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 prfallback=1 end=28
+02:09:38 #139652 run 46361765214.1: worker failed before a decision, retained for retry
+02:09:43 #139444 run 46361083730.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:09:43 #139444 run 46361083730.1: worker failed before a decision, retained for retry
+02:09:44 #139655 row b139655-19bce82d0ecf.3: batch verdict of 2026-11-30T10:51:57Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:10:11 #139633 run 46361695060.1: 95s  Tphases=pr=0 prquery=0 refs=65 decide=65 lintprep=85 indexed=85 lint=85 orderstart=85 orderclear=85 premerge=85 end=95exit 0 already on main
+02:11:47 queue: 1 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:12:49 #139585 run 46361572043.1: 585s  Tphases=pr=0 prquery=1 refs=71 decide=71 lintprep=79 indexed=79 lint=80 orderstart=80 orderunknown=132 premerge=132 merged=583 end=584exit 0 merged by git
+02:12:50 #139599 run 46361608458.1: 570s  Tphases=pr=0 prquery=1 refs=58 decide=58 lintprep=68 indexed=68 lint=68 orderstart=68 orderunknown=117 premerge=118 merged=568 end=569exit 0 merged by git
+02:12:50 #139602 run 46361609416.1: 552s  Tphases=pr=0 prquery=0 refs=47 decide=47 lintprep=54 indexed=55 lint=55 orderstart=55 orderunknown=99 premerge=100 merged=550 end=552exit 0 merged by git
+02:12:50 #139614 run 46361644185.1: 285s  Tphases=pr=0 prquery=1 headref=35 refs=35 decide=35 lintprep=39 indexed=39 lint=39 orderstart=39 orderclear=40 premerge=40 merged=283 end=285exit 0 merged by git
+02:12:50 #139583 run 46361567843.1: 585s  Tphases=pr=0 prquery=0 refs=41 decide=42 lintprep=67 indexed=67 lint=67 orderstart=67 orderunknown=132 premerge=132 merged=583 end=585exit 0 merged by git
+02:12:50 #139610 run 46361631360.1: 292s  Tphases=pr=0 prquery=0 headref=11 refs=11 decide=11 lintprep=16 indexed=16 lint=16 orderstart=16 orderunknown=30 premerge=30 merged=290 end=292exit 0 merged by git
+02:12:50 #139569 run 46361672500.1: 588s  Tphases=pr=1 prquery=1 refs=135 decide=135 lintprep=182 indexed=183 lint=183 orderstart=183 orderclear=183 premerge=183 merged=586 end=588exit 0 merged by git
+02:12:50 #139593 run 46361589393.1: 576s  Tphases=pr=0 prquery=1 refs=74 decide=74 lintprep=81 indexed=81 lint=81 orderstart=81 orderunknown=123 premerge=123 merged=574 end=576exit 0 merged by git
+02:12:50 #139651 run 46361766338.1: 222s  Tphases=pr=0 prquery=1 headref=8 refs=8 decide=8 lintprep=34 indexed=34 lint=34 orderstart=34 orderunknown=34 premerge=35 merged=220 end=222exit 0 merged by git
+02:12:50 #139646 run 46361760861.1: 248s  Tphases=pr=0 prquery=0 refs=33 decide=33 lintprep=59 indexed=59 lint=59 orderstart=59 orderunknown=61 premerge=61 merged=246 end=248exit 0 merged by git
+02:12:50 #139617 run 46361651455.1: 292s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=14 lintprep=18 indexed=19 lint=19 orderstart=19 orderunknown=29 premerge=30 merged=290 end=292exit 0 merged by git
+02:12:50 #139643 run 46361754872.1: 253s  Tphases=pr=0 prquery=1 refs=34 decide=34 lintprep=38 indexed=38 lint=38 orderstart=38 orderunknown=66 premerge=66 merged=251 end=253exit 0 merged by git
+02:12:50 #139567 run 46361677709.1: 586s  Tphases=pr=0 prquery=1 refs=80 decide=80 lintprep=86 indexed=86 lint=86 orderstart=86 orderunknown=133 premerge=133 merged=584 end=586exit 0 merged by git
+02:12:50 #139608 run 46361633018.1: 292s  Tphases=pr=0 prquery=1 headref=19 refs=19 decide=19 lintprep=23 indexed=23 lint=23 orderstart=23 orderunknown=30 premerge=30 merged=290 end=292exit 0 merged by git
+02:12:50 #139623 run 46361662803.1: 291s  Tphases=pr=0 prquery=1 headref=9 refs=9 decide=10 lintprep=36 indexed=36 lint=36 orderstart=36 orderunknown=42 premerge=42 merged=289 end=291exit 0 merged by git
+02:12:50 #139607 run 46361627793.1: 295s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=12 lintprep=37 indexed=38 lint=38 orderstart=38 orderclear=38 premerge=38 merged=293 end=295exit 0 merged by git
+02:12:50 #139603 run 46361612036.1: 318s  Tphases=pr=0 prquery=0 headref=10 refs=10 decide=10 lintprep=14 indexed=14 lint=14 orderstart=14 orderclear=15 premerge=15 merged=316 end=318exit 0 merged by git
+02:12:51 #139640 run 46361733655.1: 254s  Tphases=pr=0 prquery=1 refs=36 decide=36 lintprep=48 indexed=48 lint=49 orderstart=49 orderunknown=66 premerge=66 merged=251 end=254exit 0 merged by git
+02:12:51 #139642 run 46361941125.1: 252s  Tphases=pr=0 prquery=1 headref=15 refs=15 decide=15 lintprep=48 indexed=48 lint=48 orderstart=48 orderunknown=64 premerge=64 merged=249 end=252exit 0 merged by git
+02:12:51 #139655 run 46361779571.1: 183s  Tphases=pr=0 prquery=0 headref=23 refs=23 decide=23 lintprep=28 indexed=28 lint=28 orderstart=28 orderclear=28 premerge=28 merged=181 end=183exit 0 merged by git
+02:12:51 #139641 run 46361744645.1: 254s  Tphases=pr=0 prquery=1 refs=38 decide=38 lintprep=51 indexed=51 lint=51 orderstart=51 orderunknown=66 premerge=66 merged=251 end=254exit 0 merged by git
+02:12:51 #139645 run 46361754734.1: 254s  Tphases=pr=0 prquery=1 refs=37 decide=37 lintprep=49 indexed=50 lint=50 orderstart=50 orderunknown=66 premerge=66 merged=251 end=254exit 0 merged by git
+02:12:51 #139586 run 46361576037.1: 586s group commit: 51 merges fetch=11.289145616s build=13.711743582s push=56.651624191s builder=index slot=50 requests=54 Tphases=pr=0 prquery=1 refs=89 decide=89 lintprep=131 indexed=132 lint=132 orderstart=132 orderunknown=132 premerge=132 merged=583 end=585exit 0 merged by git
+02:12:51 #139630 run 46361689590.1: 254s  Tphases=pr=0 prquery=0 refs=56 decide=56 lintprep=82 indexed=82 lint=82 orderstart=82 orderclear=82 premerge=82 merged=252 end=254exit 0 merged by git
+02:12:51 #139618 run 46361649054.1: 292s  Tphases=pr=0 prquery=0 refs=42 decide=42 lintprep=90 indexed=90 lint=90 orderstart=90 orderclear=90 premerge=90 merged=290 end=292exit 0 merged by git
+02:12:51 #139624 run 46361656210.1: 292s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=12 lintprep=17 indexed=17 lint=17 orderstart=17 orderunknown=42 premerge=42 merged=289 end=292exit 0 merged by git
+02:12:51 #139656 run 46361996932.1: 155s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=7 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=152 end=155exit 0 merged by git
+02:12:51 #139619 run 46361646918.1: 285s  Tphases=pr=0 prquery=0 headref=35 refs=35 decide=35 lintprep=39 indexed=40 lint=40 orderstart=40 orderclear=40 premerge=40 merged=283 end=285exit 0 merged by git
+02:12:52 #139587 run 46361579973.1: 587s  Tphases=pr=0 prquery=1 refs=68 decide=68 lintprep=75 indexed=76 lint=76 orderstart=76 orderunknown=132 premerge=132 merged=584 end=587exit 0 merged by git
+02:12:52 #139601 run 46361609468.1: 554s  Tphases=pr=0 prquery=0 refs=40 decide=40 lintprep=49 indexed=49 lint=49 orderstart=49 orderunknown=100 premerge=101 merged=551 end=554exit 0 merged by git
+02:12:52 #139625 run 46361656967.1: 287s  Tphases=pr=0 prquery=0 headref=36 refs=36 decide=36 lintprep=40 indexed=40 lint=41 orderstart=41 orderclear=41 premerge=41 merged=283 end=286exit 0 merged by git
+02:12:52 #139579 run 46361541491.1: 588s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=16 lintprep=186 indexed=187 lint=187 orderstart=187 orderclear=187 premerge=187 merged=584 end=588exit 0 merged by git
+02:12:52 #139615 run 46361647639.1: 287s  Tphases=pr=0 prquery=0 headref=34 refs=34 decide=35 lintprep=39 indexed=39 lint=39 orderstart=39 orderclear=40 premerge=40 merged=282 end=286exit 0 merged by git
+02:12:52 #139572 run 46361708484.1: 589s  Tphases=pr=0 prquery=0 refs=117 decide=117 lintprep=121 indexed=121 lint=121 orderstart=121 orderunknown=134 premerge=135 merged=586 end=589exit 0 merged by git
+02:12:52 #139594 run 46361602166.1: 575s  Tphases=pr=0 prquery=0 refs=57 decide=57 lintprep=65 indexed=65 lint=65 orderstart=65 orderunknown=120 premerge=121 merged=572 end=575exit 0 merged by git
+02:12:52 #139605 run 46361619563.1: 302s  Tphases=pr=0 prquery=1 headref=13 refs=13 decide=13 lintprep=19 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=298 end=301exit 0 merged by git
+02:12:52 #139634 run 46361704337.1: 254s  Tphases=pr=0 prquery=0 headref=8 refs=8 decide=8 lintprep=12 indexed=12 lint=12 orderstart=12 orderunknown=64 premerge=64 merged=249 end=253exit 0 merged by git
+02:12:52 #139578 run 46361542641.1: 588s  Tphases=pr=0 prquery=1 refs=70 decide=70 lintprep=83 indexed=83 lint=84 orderstart=84 orderunknown=133 premerge=133 merged=585 end=588exit 0 merged by git
+02:12:53 #139620 run 46361656271.1: 294s  Tphases=pr=0 prquery=0 headref=31 refs=31 decide=31 lintprep=35 indexed=36 lint=36 orderstart=36 orderunknown=42 premerge=42 merged=290 end=294exit 0 merged by git
+02:12:53 #139609 run 46361626319.1: 295s  Tphases=pr=0 prquery=0 headref=12 refs=12 decide=12 lintprep=17 indexed=17 lint=17 orderstart=17 orderunknown=42 premerge=42 merged=290 end=294exit 0 merged by git
+02:12:53 #139571 run 46361528901.1: 589s  Tphases=pr=0 prquery=1 refs=41 decide=41 lintprep=66 indexed=66 lint=66 orderstart=66 orderunknown=133 premerge=133 merged=586 end=588exit 0 merged by git
+02:12:53 #139650 run 46361761113.1: 225s  Tphases=pr=0 prquery=1 headref=34 refs=34 decide=34 lintprep=38 indexed=38 lint=39 orderstart=39 orderclear=39 premerge=39 merged=221 end=225exit 0 merged by git
+02:12:53 #139654 run 46361769105.1: 222s  Tphases=pr=0 prquery=1 headref=29 refs=29 decide=29 lintprep=47 indexed=48 lint=48 orderstart=48 orderclear=48 premerge=48 merged=218 end=221exit 0 merged by git
+02:12:53 #139580 run 46361731748.1: 588s  Tphases=pr=0 prquery=0 refs=71 decide=71 lintprep=83 indexed=84 lint=84 orderstart=84 orderunknown=132 premerge=133 merged=585 end=588exit 0 merged by git
+02:12:53 #139648 run 46361762813.1: 251s  Tphases=pr=0 prquery=0 refs=48 decide=48 lintprep=53 indexed=53 lint=54 orderstart=54 orderunknown=61 premerge=61 merged=246 end=251exit 0 merged by git
+02:12:53 #139612 run 46361629831.1: 288s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=12 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=36 premerge=36 merged=284 end=288exit 0 merged by git
+02:12:53 #139626 run 46361672645.1: 288s  Tphases=pr=0 prquery=1 headref=13 refs=13 decide=13 lintprep=16 indexed=16 lint=17 orderstart=17 orderunknown=36 premerge=36 merged=284 end=288exit 0 merged by git
+02:12:53 #139588 run 46361580716.1: 587s  Tphases=pr=0 prquery=1 refs=119 decide=119 lintprep=183 indexed=183 lint=183 orderstart=183 orderclear=183 premerge=183 merged=583 end=587exit 0 merged by git
+02:12:53 #139631 run 46361841908.1: 256s  Tphases=pr=0 prquery=0 headref=17 refs=17 decide=17 lintprep=50 indexed=51 lint=51 orderstart=51 orderunknown=56 premerge=56 merged=251 end=256exit 0 merged by git
+02:12:54 #139590 run 46361579090.1: 586s  Tphases=pr=0 prquery=1 refs=69 decide=69 lintprep=79 indexed=79 lint=80 orderstart=80 orderunknown=129 premerge=130 merged=582 end=586exit 0 merged by git
+02:12:54 #139613 run 46361645222.1: 290s  Tphases=pr=0 prquery=1 headref=36 refs=36 decide=36 lintprep=41 indexed=41 lint=42 orderstart=42 orderclear=42 premerge=42 merged=284 end=290exit 0 merged by git
+02:12:56 #139657 row b139657-9f6badf13c28.3: batch verdict of 2026-12-02T00:36:43Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+02:12:57 #139661 row b139661-7748d8739d0d.3: batch verdict of 2026-12-01T22:14:38Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:12:58 #139667 row b139667-f449ae77671e.3: batch verdict of 2026-11-30T14:24:04Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:12:59 #139668 row b139668-07c994c29433.3: batch verdict of 2026-11-30T16:57:49Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:13:00 #139678 row b139678-ac86b70f8ca0.3: batch verdict of 2026-12-02T03:19:43Z (run 46796750741) cannot be reloaded on this runner, left to the census for a new check
+02:13:00 #139573 run 46361533295.1: 597s  Tphases=pr=0 prquery=0 refs=73 decide=73 lintprep=84 indexed=84 lint=84 orderstart=84 orderunknown=133 premerge=133 end=597exit 0 
+02:13:00 #139591 run 46361808880.1: 592s  Tphases=pr=0 prquery=1 refs=106 decide=106 lintprep=110 indexed=110 lint=110 orderstart=110 orderunknown=128 premerge=128 end=592exit 0 already on main
+02:13:01 #139681 row b139681-ec1b5458e979.3: batch verdict of 2026-12-02T00:38:49Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+02:13:01 #139575 run 46361705493.1: 595s  Tphases=pr=0 prquery=1 refs=77 decide=78 lintprep=85 indexed=85 lint=85 orderstart=85 orderunknown=131 premerge=132 end=595exit 0 already on main
+02:13:01 #139686 row b139686-ec073a2eb99f.3: batch verdict of 2026-12-01T22:15:02Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:13:02 #139687 row b139687-6cf87503a814.3: batch verdict of 2026-11-30T23:01:03Z (run 46523447540) cannot be reloaded on this runner, left to the census for a new check
+02:13:02 #139688 row b139688-445ae6403fbf.3: batch verdict of 2026-11-30T10:40:11Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:13:02 #139689 row b139689-64fce69460e5.3: batch verdict of 2026-12-01T13:38:24Z (run 46643354516) cannot be reloaded on this runner, left to the census for a new check
+02:13:02 #139691 row b139691-779e16efe9d1.3: batch verdict of 2026-12-02T08:49:18Z (run 46841681735) cannot be reloaded on this runner, left to the census for a new check
+02:13:03 #139695 row b139695-123bdc32e3ad.3: batch verdict of 2026-11-30T16:49:28Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:13:03 #139696 row b139696-9291e4708549.3: batch verdict of 2026-11-30T10:37:17Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:13:03 #139698 row b139698-f3b45dd6a8ce.3: batch verdict of 2026-11-30T14:26:09Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:13:03 #139701 row b139701-3ada73618b08.3: batch verdict of 2026-11-30T16:53:32Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:13:04 #139708 row b139708-81e0e9f903a1.3: batch verdict of 2026-11-30T16:47:32Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:13:04 #139595 run 46361605693.1: 7s  Tphases=pr=0 prfallback=1 end=7exit 0 
+02:13:06 #139598 run 46361607531.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:06 #139598 run 46361607531.1: worker failed before a decision, retained for retry
+02:13:06 #139652 run 46361765214.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:06 #139652 run 46361765214.1: worker failed before a decision, retained for retry
+02:13:06 #139627 run 46361869014.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 0 
+02:13:07 #139629 run 46361817476.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:07 #139629 run 46361817476.1: worker failed before a decision, retained for retry
+02:13:07 #139444 run 46361083730.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 0 
+02:13:07 #139628 run 46361680809.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:07 #139628 run 46361680809.1: worker failed before a decision, retained for retry
+02:13:08 #139658 run 46361786787.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+02:13:08 #139606 run 46361623965.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 0 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:08 #139658 run 46361786787.1: worker failed before a decision, retained for retry
+02:13:09 #139719 row b139719-c03bfd44546e.3: batch verdict of 2026-12-01T22:37:02Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:13:10 #139693 run 46361846452.1: 5s  Tphases=pr=0 prfallback=0 end=5exit 0 
+02:13:11 #139685 run 46362040049.1: 8s  Tphases=pr=0 prfallback=1 end=8exit 0 
+02:13:12 #139720 row b139720-bf2aae9269dc.3: batch verdict of 2026-12-02T10:42:41Z (run 46855074762) cannot be reloaded on this runner, left to the census for a new check
+02:13:12 #139722 row b139722-5e5a8e6df561.3: batch verdict of 2026-11-30T10:37:45Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:13:13 #139725 row b139725-78d39c08255c.3: batch verdict of 2026-12-02T10:41:59Z (run 46855074762) cannot be reloaded on this runner, left to the census for a new check
+02:13:15 #139709 run 46361891658.1: 9s  Tphases=pr=0 prfallback=2 end=9exit 0 
+02:13:16 #139711 run 46361905321.1: 10s  Tphases=pr=1 prfallback=2 end=10exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=1 prfallback=2 end=10
+02:13:16 #139711 run 46361905321.1: worker failed before a decision, retained for retry
+02:13:21 #139660 run 46361787065.1: 22s  Tphases=pr=1 prfallback=1 end=22exit 0 skip: stale
+02:13:25 #139724 run 46372740411.1: 9s  Tphases=pr=0 prfallback=1 end=9exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+02:13:25 #139724 run 46361933021.1: 11s  Tphases=pr=1 prfallback=2 end=11exit 0 
+02:13:25 #139724 run 46372740411.1: worker failed before a decision, retained for retry
+02:13:26 #139724 run 46388489598.1: 10s  Tphases=pr=0 prfallback=1 end=9exit 1 
+02:13:26 #139724 run 46413312955.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=9
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=10
+02:13:26 #139724 run 46388489598.1: worker failed before a decision, retained for retry
+02:13:26 #139724 run 46413312955.1: worker failed before a decision, retained for retry
+02:13:28 #139724 run 46374697506.1: 13s  Tphases=pr=0 prfallback=1 end=13exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=13
+02:13:28 #139724 run 46374697506.1: worker failed before a decision, retained for retry
+02:13:32 #139726 run 46361939755.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 0 
+02:13:41 #139731 row b139731-0a8774a42a9d.3: batch verdict of 2026-12-01T22:14:00Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:13:41 #139732 row b139732-394009f353ef.3: batch verdict of 2026-11-30T23:00:45Z (run 46523447540) cannot be reloaded on this runner, left to the census for a new check
+02:13:41 #139734 row b139734-42fcddba24e5.3: batch verdict of 2026-11-30T12:59:49Z (run 46416853711) cannot be reloaded on this runner, left to the census for a new check
+02:13:41 #139737 row b139737-e08a26a32808.3: batch verdict of 2026-11-30T16:46:57Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:13:44 #139732 run 46361961360.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:13:44 #139738 row b139738-fa8e979c2eb5.3: batch verdict of 2026-11-30T14:27:50Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:13:47 #139729 run 46361953403.1: 6s  Tphases=pr=0 prfallback=1 end=6exit 0 
+02:13:48 #139739 row b139739-c591bd917b95.3: batch verdict of 2026-12-01T22:35:20Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:15:38 #139680 run 46362015181.1: 156s  Tphases=pr=0 prquery=1 refs=111 decide=112 lintprep=119 indexed=120 lint=120 orderstart=120 orderclear=120 premerge=120 end=156exit 0 already on main
+02:15:45 queue: 1 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:15:48 #139598 run 46361607531.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:15:48 #139598 run 46361607531.1: worker failed before a decision, retained for retry
+02:15:51 #139628 run 46361680809.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=2
+02:15:51 #139628 run 46361680809.1: worker failed before a decision, retained for retry
+02:15:53 #139629 run 46361817476.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=1
+02:15:53 #139629 run 46361817476.1: worker failed before a decision, retained for retry
+02:15:55 #139652 run 46361765214.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:15:55 #139652 run 46361765214.1: worker failed before a decision, retained for retry
+02:15:57 #139658 run 46361786787.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:15:57 #139658 run 46361786787.1: worker failed before a decision, retained for retry
+02:16:00 #139711 run 46361905321.1: 2s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:16:00 #139711 run 46361905321.1: worker failed before a decision, retained for retry
+02:16:05 #139691 run 46361842987.1: 182s  Tphases=pr=1 prquery=1 refs=61 decide=61 lintprep=103 indexed=104 lint=104 orderstart=104 orderunknown=115 premerge=115 end=182exit 0 already on main
+02:16:05 #139706 run 46361886085.1: 180s  Tphases=pr=0 prquery=0 refs=26 decide=26 lintprep=105 indexed=106 lint=106 orderstart=106 orderunknown=113 premerge=113 end=180exit 0 already on main
+02:16:38 #139740 row b139740-d3994032d2f4.3: batch verdict of 2026-11-30T10:39:40Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:16:40 #139724 run 46374697506.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=1
+02:16:40 #139724 run 46374697506.1: worker failed before a decision, retained for retry
+02:16:40 #139724 run 46372740411.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=1
+02:16:40 #139724 run 46372740411.1: worker failed before a decision, retained for retry
+02:16:42 #139718 run 46361914974.1: 212s  Tphases=pr=1 prquery=1 refs=94 decide=94 lintprep=170 indexed=170 lint=170 orderstart=170 orderclear=170 premerge=170 end=212exit 0 already on main
+02:17:53 #139665 run 46361793631.1: 294s  Tphases=pr=0 prquery=1 headref=27 refs=27 decide=29 lintprep=97 indexed=97 lint=97 orderstart=97 orderclear=98 premerge=98 merged=293 end=294exit 0 merged by git
+02:17:53 #139735 run 46361965532.1: 251s  Tphases=pr=0 prquery=0 refs=64 decide=64 lintprep=166 indexed=166 lint=166 orderstart=166 orderclear=166 premerge=166 merged=250 end=251exit 0 merged by git
+02:17:53 #139728 run 46361944476.1: 252s  Tphases=pr=0 prquery=1 refs=64 decide=64 lintprep=104 indexed=106 lint=106 orderstart=106 orderclear=106 premerge=106 merged=251 end=252exit 0 merged by git
+02:17:54 #139679 run 46361817220.1: 292s  Tphases=pr=0 prquery=1 headref=27 refs=27 decide=28 lintprep=67 indexed=67 lint=67 orderstart=68 orderunknown=116 premerge=116 merged=290 end=292exit 0 merged by git
+02:17:54 #139672 run 46361799092.1: 294s  Tphases=pr=1 prquery=2 headref=29 refs=29 decide=30 lintprep=35 indexed=35 lint=35 orderstart=35 orderunknown=107 premerge=107 merged=293 end=294exit 0 merged by git
+02:17:54 #139671 run 46361795032.1: 294s  Tphases=pr=0 prquery=1 headref=33 refs=33 decide=33 lintprep=103 indexed=103 lint=103 orderstart=103 orderunknown=107 premerge=107 merged=293 end=294exit 0 merged by git
+02:17:54 #139662 run 46362000894.1: 295s group commit: 47 merges fetch=15.337287420s build=1.635834596s push=46.352426633s builder=group slot=19 requests=49 Tphases=pr=0 prquery=1 headref=28 refs=28 decide=30 lintprep=49 indexed=49 lint=49 orderstart=49 orderclear=49 premerge=49 merged=293 end=295exit 0 merged by git
+02:17:54 #139659 run 46361786789.1: 296s  Tphases=pr=0 prquery=1 headref=21 refs=22 decide=23 lintprep=107 indexed=107 lint=107 orderstart=108 orderclear=108 premerge=108 merged=295 end=296exit 0 merged by git
+02:17:54 #139688 run 46361836254.1: 284s  Tphases=pr=0 prquery=1 refs=106 decide=106 lintprep=118 indexed=118 lint=118 orderstart=118 orderclear=118 premerge=118 merged=283 end=284exit 0 merged by git
+02:17:56 #139663 run 46361795290.1: 296s  Tphases=pr=0 prquery=1 refs=41 decide=41 lintprep=104 indexed=104 lint=104 orderstart=104 orderclear=104 premerge=105 merged=295 end=296exit 0 merged by git
+02:17:56 #139695 run 46361853737.1: 285s  Tphases=pr=0 prquery=1 refs=103 decide=103 lintprep=112 indexed=112 lint=112 orderstart=112 orderclear=112 premerge=112 merged=283 end=284exit 0 merged by git
+02:17:56 #139673 run 46361802197.1: 295s  Tphases=pr=0 prquery=1 refs=117 decide=117 lintprep=127 indexed=127 lint=127 orderstart=127 orderclear=127 premerge=127 merged=293 end=295exit 0 merged by git
+02:17:57 #139721 run 46361920813.1: 283s  Tphases=pr=0 prquery=1 headref=21 refs=21 decide=21 lintprep=85 indexed=86 lint=86 orderstart=86 orderunknown=104 premerge=104 merged=280 end=282exit 0 merged by git
+02:17:57 #139696 run 46361852885.1: 285s  Tphases=pr=0 prquery=1 refs=51 decide=51 lintprep=88 indexed=88 lint=88 orderstart=88 orderunknown=107 premerge=107 merged=283 end=285exit 0 merged by git
+02:17:57 #139738 run 46361982500.1: 250s  Tphases=pr=0 prquery=1 refs=60 decide=60 lintprep=102 indexed=102 lint=103 orderstart=103 orderclear=103 premerge=103 merged=248 end=250exit 0 merged by git
+02:17:57 #139705 run 46362095690.1: 291s  Tphases=pr=0 prquery=0 headref=19 refs=19 decide=21 lintprep=96 indexed=96 lint=96 orderstart=96 orderunknown=113 premerge=114 merged=290 end=291exit 0 merged by git
+02:17:57 #139676 run 46361933344.1: 295s  Tphases=pr=0 prquery=1 headref=29 refs=29 decide=30 lintprep=100 indexed=100 lint=100 orderstart=100 orderunknown=117 premerge=118 merged=294 end=295exit 0 merged by git
+02:17:57 #139667 run 46362172260.1: 288s  Tphases=pr=0 prquery=1 refs=84 decide=85 lintprep=92 indexed=92 lint=92 orderstart=92 orderunknown=110 premerge=111 merged=287 end=288exit 0 merged by git
+02:17:57 #139697 run 46361851253.1: 292s  Tphases=pr=0 prquery=1 headref=21 refs=21 decide=22 lintprep=28 indexed=29 lint=29 orderstart=29 orderunknown=114 premerge=115 merged=291 end=292exit 0 merged by git
+02:17:57 #139686 run 46361832232.1: 288s  Tphases=pr=0 prquery=2 headref=24 refs=24 decide=24 lintprep=86 indexed=86 lint=86 orderstart=86 orderunknown=109 premerge=110 merged=286 end=287exit 0 merged by git
+02:17:57 #139702 run 46361869873.1: 292s  Tphases=pr=0 prquery=0 headref=20 refs=20 decide=22 lintprep=29 indexed=29 lint=30 orderstart=30 orderunknown=113 premerge=114 merged=290 end=292exit 0 merged by git
+02:17:58 #139690 run 46361838515.1: 294s  Tphases=pr=0 prquery=1 refs=95 decide=95 lintprep=146 indexed=146 lint=146 orderstart=146 orderclear=146 premerge=146 merged=292 end=294exit 0 merged by git
+02:17:58 #139713 run 46361908675.1: 290s  Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=141 indexed=142 lint=142 orderstart=142 orderclear=142 premerge=142 merged=288 end=290exit 0 merged by git
+02:17:58 #139698 run 46361854035.1: 286s  Tphases=pr=0 prquery=1 headref=21 refs=21 decide=21 lintprep=90 indexed=91 lint=91 orderstart=91 orderunknown=107 premerge=107 merged=283 end=286exit 0 merged by git
+02:17:58 #139723 run 46361925032.1: 283s  Tphases=pr=0 prquery=1 refs=92 decide=93 lintprep=134 indexed=135 lint=135 orderstart=135 orderclear=135 premerge=135 merged=281 end=283exit 0 merged by git
+02:17:58 #139661 run 46361783607.1: 290s  Tphases=pr=0 prquery=1 headref=20 refs=20 decide=21 lintprep=27 indexed=27 lint=27 orderstart=27 orderunknown=110 premerge=110 merged=286 end=289exit 0 merged by git
+02:17:58 #139720 run 46361918405.1: 280s  Tphases=pr=0 prquery=2 headref=18 refs=18 decide=18 lintprep=82 indexed=82 lint=82 orderstart=82 orderunknown=101 premerge=101 merged=277 end=280exit 0 merged by git
+02:17:58 #139708 run 46361882441.1: 285s  Tphases=pr=0 prquery=1 refs=84 decide=84 lintprep=91 indexed=91 lint=91 orderstart=91 orderunknown=106 premerge=106 merged=283 end=285exit 0 merged by git
+02:17:58 #139681 run 46361823087.1: 289s  Tphases=pr=0 prquery=1 refs=40 decide=40 lintprep=88 indexed=89 lint=90 orderstart=90 orderunknown=109 premerge=110 merged=286 end=288exit 0 merged by git
+02:17:58 #139674 run 46362010704.1: 297s  Tphases=pr=0 prquery=1 refs=102 decide=103 lintprep=184 indexed=184 lint=184 orderstart=184 orderclear=184 premerge=184 merged=295 end=296exit 0 merged by git
+02:17:58 #139719 run 46361916861.1: 283s  Tphases=pr=0 prquery=2 headref=20 refs=20 decide=20 lintprep=84 indexed=84 lint=84 orderstart=84 orderunknown=103 premerge=103 merged=280 end=282exit 0 merged by git
+02:17:58 #139737 run 46361978538.1: 255s  Tphases=pr=0 prquery=0 refs=40 decide=40 lintprep=66 indexed=66 lint=66 orderstart=66 orderunknown=77 premerge=77 merged=253 end=255exit 0 merged by git
+02:17:59 #139678 run 46362037871.1: 289s  Tphases=pr=0 prquery=1 headref=22 refs=22 decide=23 lintprep=111 indexed=112 lint=112 orderstart=112 orderclear=112 premerge=112 merged=287 end=289exit 0 merged by git
+02:17:59 #139657 run 46361782650.1: 291s  Tphases=pr=0 prquery=1 refs=93 decide=93 lintprep=102 indexed=102 lint=102 orderstart=102 orderunknown=110 premerge=110 merged=287 end=290exit 0 merged by git
+02:17:59 #139703 run 46361879042.1: 293s  Tphases=pr=0 prquery=1 headref=22 refs=22 decide=24 lintprep=30 indexed=31 lint=31 orderstart=31 orderunknown=113 premerge=113 merged=289 end=293exit 0 merged by git
+02:17:59 #139687 run 46361833084.1: 290s  Tphases=pr=0 prquery=1 refs=88 decide=88 lintprep=171 indexed=171 lint=171 orderstart=171 orderclear=171 premerge=171 merged=286 end=288exit 0 merged by git
+02:17:59 #139701 run 46361860152.1: 287s  Tphases=pr=0 prquery=0 refs=95 decide=95 lintprep=137 indexed=138 lint=138 orderstart=138 orderclear=138 premerge=138 merged=283 end=286exit 0 merged by git
+02:17:59 #139670 run 46361796572.1: 299s  Tphases=pr=0 prquery=1 refs=107 decide=107 lintprep=149 indexed=150 lint=150 orderstart=150 orderclear=150 premerge=150 merged=295 end=298exit 0 merged by git
+02:17:59 #139727 run 46361938853.1: 278s  Tphases=pr=0 prquery=2 refs=99 decide=99 lintprep=109 indexed=110 lint=110 orderstart=110 orderclear=110 premerge=110 merged=275 end=277exit 0 merged by git
+02:17:59 #139699 run 46361855241.1: 295s  Tphases=pr=0 prquery=1 headref=27 refs=27 decide=28 lintprep=122 indexed=122 lint=122 orderstart=122 orderclear=122 premerge=122 merged=293 end=295exit 0 merged by git
+02:18:00 #139722 run 46361925611.1: 281s  Tphases=pr=0 prquery=1 refs=86 decide=86 lintprep=168 indexed=168 lint=168 orderstart=168 orderclear=168 premerge=168 merged=279 end=281exit 0 merged by git
+02:18:00 #139739 run 46361982807.1: 250s  Tphases=pr=0 prquery=1 refs=60 decide=60 lintprep=90 indexed=90 lint=90 orderstart=90 orderclear=90 premerge=90 merged=248 end=250exit 0 merged by git
+02:18:00 #139736 run 46361970040.1: 258s  Tphases=pr=0 prquery=1 refs=63 decide=63 lintprep=145 indexed=145 lint=145 orderstart=145 orderclear=145 premerge=145 merged=255 end=258exit 0 merged by git
+02:18:00 #139683 run 46361947511.1: 297s  Tphases=pr=0 prquery=1 refs=104 decide=104 lintprep=147 indexed=148 lint=148 orderstart=148 orderclear=148 premerge=148 merged=294 end=297exit 0 merged by git
+02:18:00 #139734 run 46361971287.1: 257s  Tphases=pr=0 prquery=0 refs=44 decide=44 lintprep=49 indexed=49 lint=49 orderstart=49 orderunknown=77 premerge=77 merged=253 end=257exit 0 merged by git
+02:18:01 #139668 run 46364256616.1: 291s  Tphases=pr=0 prquery=1 refs=95 decide=96 lintprep=138 indexed=140 lint=140 orderstart=140 orderclear=140 premerge=140 merged=286 end=291exit 0 merged by git
+02:18:01 #139731 run 46361955924.1: 258s  Tphases=pr=0 prquery=0 refs=35 decide=35 lintprep=53 indexed=54 lint=54 orderstart=54 orderunknown=77 premerge=77 merged=253 end=258exit 0 merged by git
+02:18:17 #139714 run 46361910123.1: 309s  Tphases=pr=0 prquery=1 refs=103 decide=104 lintprep=177 indexed=178 lint=178 orderstart=178 orderclear=178 premerge=178 end=309exit 0 already on main
+02:18:18 #139725 run 46361934608.1: 300s  Tphases=pr=0 prquery=2 refs=85 decide=85 lintprep=161 indexed=161 lint=161 orderstart=161 orderclear=161 premerge=161 end=300exit 0 already on main
+02:18:47 #139724 run 46388489598.1: 7s  Tphases=pr=0 prfallback=1 end=7exit 0 
+02:19:00 #139598 run 46361607531.1: 6s  Tphases=pr=0 prfallback=1 end=6exit 0 
+02:19:06 #139628 run 46361680809.1: 6s  Tphases=pr=0 prfallback=0 end=6exit 0 
+02:19:07 #139629 run 46361817476.1: 7s  Tphases=pr=0 prfallback=1 end=7exit 0 
+02:19:08 #139652 run 46361765214.1: 5s  Tphases=pr=0 prfallback=1 end=5exit 0 
+02:19:11 #139724 run 46372740411.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:19:11 #139658 run 46361786787.1: 4s  Tphases=pr=0 prfallback=1 end=4exit 0 
+02:19:14 #139724 run 46374697506.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:19:14 #139724 run 46413312955.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:19:14 #139742 row b139742-ada341e2d9d5.3: batch verdict of 2026-12-01T21:24:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:19:21 #139743 row b139743-d751608b7a56.3: batch verdict of 2026-11-30T14:25:03Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:19:25 #139711 run 46361905321.1: 17s  Tphases=pr=0 prfallback=1 end=17exit 0 
+02:19:34 #139742 run 46428370613.1: 18s  Tphases=pr=0 prfallback=1 end=18exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=18
+02:19:34 #139742 run 46428370613.1: worker failed before a decision, retained for retry
+02:19:36 #139745 run 46362002678.1: 14s  Tphases=pr=0 prfallback=1 end=14exit 0 
+02:21:34 #139717 run 46361915840.1: 507s group commit: 1 merges fetch=20.527866774s build=.424447894s push=19.232267455s builder=index slot=11 requests=1 Tphases=pr=0 prquery=1 refs=100 decide=101 lintprep=123 indexed=124 lint=124 orderstart=124 orderclear=124 premerge=124 merged=504 end=506exit 0 merged by git
+02:22:24 queue: 1 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:22:24 #139756 row b139756-bb3a88738b63.3: batch verdict of 2026-11-30T16:50:32Z (run 46457305846) cannot be reloaded on this runner, left to the census for a new check
+02:22:42 #139759 row b139759-a5095a7a29d1.3: batch verdict of 2026-12-01T20:18:54Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:22:53 #139761 row b139761-2f2fbdc2d491.3: batch verdict of 2026-11-30T14:25:03Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:22:54 #139767 row b139767-0cb0de8f7c12.3: batch verdict of 2026-12-01T20:18:44Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:22:54 #139771 row b139771-3de18bd042d3.3: batch verdict of 2026-12-01T22:15:02Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:22:57 #139782 row b139782-0d4163de5855.3: batch verdict of 2026-11-30T14:24:19Z (run 46425918821) cannot be reloaded on this runner, left to the census for a new check
+02:22:57 #139742 run 46428370613.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=1 end=2
+02:22:57 #139742 run 46428370613.1: worker failed before a decision, retained for retry
+02:23:03 #139778 run 46362240489.1: 7s  Tphases=pr=0 prfallback=1 end=6exit 0 
+02:23:04 #139785 row b139785-f43fe362b6d5.3: batch verdict of 2026-11-30T10:48:35Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:23:06 #139771 run 46362203240.1: 7s  Tphases=pr=0 prfallback=1 end=7exit 0 
+02:23:07 #139786 row b139786-db0c5e1f8747.3: batch verdict of 2026-11-30T10:39:22Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+02:25:23 #139762 run 46362202306.1: 148s  Tphases=pr=0 prquery=1 refs=107 decide=108 lintprep=116 indexed=116 lint=116 orderstart=116 orderunknown=143 premerge=143 end=148exit 0 already on main
+02:25:27 #139751 run 46362007728.1: 335s  Tphases=pr=0 prquery=0 refs=59 decide=59 lintprep=109 indexed=110 lint=110 orderstart=110 orderclear=110 premerge=110 end=335exit 0 already on main
+02:25:44 queue: 1 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:26:53 #139742 run 46428370613.1: 8s  Tphases=pr=0 prfallback=0 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 prfallback=0 end=8
+02:26:53 #139742 run 46428370613.1: worker failed before a decision, retained for retry
